@@ -1,1 +1,1 @@
-Welcome to the mipush wiki!
+***小米推送 Server API Erlang实现***
